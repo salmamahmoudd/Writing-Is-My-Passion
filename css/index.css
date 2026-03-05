@@ -174,4 +174,57 @@ h1 , h2 , h3{
 .home img {
   animation-delay: 1.2s;
 }
+.contact{
+    padding: 80px 0;
+}
+
+.contact form{
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+.text-danger, .text-success {
+  font-size: 0.9rem;
+  margin-top: 5px;
+  opacity: 0;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.text-danger.show, .text-success.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.text-danger {
+  color: #dc3545;
+}
+
+.text-success {
+  color: #28a745;
+  font-weight: 600;
+}
+.welcome-message {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  background-color: #773344;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 25px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  pointer-events: none;
+  z-index: 9999;
+  font-size: 1rem; 
+  max-width: 90%;  
+  opacity: 0;
+  transform: translateX(-50%) translateY(-10px);
+  transition: opacity 0.6s ease, transform 0.6s ease; 
+}
+
+.welcome-message.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
 

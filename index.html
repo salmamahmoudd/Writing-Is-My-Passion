@@ -11,6 +11,9 @@
   <link rel="stylesheet" href="./fontawesome-free-7.1.0-web/css/all.min.css">
 </head>
 <body>
+  <div id="welcomeMessage" class="welcome-message">
+  Welcome to Lunara! We hope you have an amazing experience 📚
+</div>
   <!-- Navbar section -->
   <nav class="navbar navbar-expand-lg bg-light shadow fixed-top">
     <div class="container-fluid">
@@ -161,33 +164,40 @@
          </section>
          <!-- End icons section -->
              <!-- Contact section -->
-  <section class="contact" id="contact">
-     <div class="container">
-       <h2 class="fw-bold mb-3 mt-4 text-center fs-1">Contact Us</h2>
-        <div class="row justify-content-center">
+<section class="contact" id="contact">
+  <div class="container">
+    <h2 class="fw-bold mb-3 mt-4 text-center fs-1">Contact Us</h2>
+    <div class="row justify-content-center">
       <div class="col-md-6">
-        <form>
+        <form id="contactForm">
           <div class="mb-3">
             <label for="name" class="form-label fw-bold">Name</label>
             <input type="text" class="form-control rounded-pill" id="name" placeholder="Your Name">
+            <small class="text-danger d-none" id="nameError">Name is required</small>
           </div>
           <div class="mb-3">
             <label for="email" class="form-label fw-bold">Email</label>
             <input type="email" class="form-control rounded-pill" id="email" placeholder="Your Email">
+            <small class="text-danger d-none" id="emailError">Valid email is required</small>
           </div>
           <div class="mb-3">
             <label for="message" class="form-label fw-bold">Message</label>
             <textarea class="form-control rounded-4" id="message" rows="5" placeholder="Your Message"></textarea>
+            <small class="text-danger d-none" id="messageError">Message cannot be empty</small>
           </div>
           <div class="text-center">
             <button type="submit" class="btn btn-lg mt-3 btn-custom">Send Message</button>
           </div>
+          <p id="successMessage" class="text-success text-center mt-3 d-none">
+            Message sent successfully ✔
+          </p>
         </form>
       </div>
     </div>
   </div>
 </section>
      <!-- End contact section -->
+        <script src="./js/index.js"></script>
   <script src="./js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
